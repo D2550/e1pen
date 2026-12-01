@@ -1,0 +1,18 @@
+{
+  "name": "E1Pen Android (JDK 17 + SDK 34)",
+  "image": "mcr.microsoft.com/devcontainers/java:1-17-bullseye",
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "remoteEnv": {
+    "ANDROID_SDK_ROOT": "/home/vscode/android-sdk"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "fwcd.kotlin"
+      ],
+      "settings": {
+        "kotlin.languageServer.enabled": true
+      }
+    }
+  }
+}

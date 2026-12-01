@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">E1 录音笔助手</string>
+    <string name="tab_remote">遥控</string>
+    <string name="tab_live">转写</string>
+    <string name="tab_files">文件</string>
+    <string name="scan">扫描设备</string>
+    <string name="stop_scan">停止扫描</string>
+    <string name="connect">连接</string>
+    <string name="disconnect">断开</string>
+    <string name="record_start">开始录音</string>
+    <string name="record_pause">暂停</string>
+    <string name="record_resume">继续</string>
+    <string name="record_stop">停止</string>
+    <string name="mark">打标记</string>
+    <string name="sync_db">同步会话库</string>
+    <string name="depair">解绑</string>
+    <string name="settings">录音设置</string>
+</resources>
